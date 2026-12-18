@@ -1,6 +1,6 @@
 # ExtracteurYouTube  <a href="https://github.com/f4axk/ExtracteurYouTube/tags">Releases</a><BR>
 Extracteur audio video Youtube 
-L'application Extracteur Audio-Vidéo YouTube v5 s'articule autour de trois onglets :<br>
+L'application Extracteur Audio-Vidéo YouTube v7 s'articule autour de trois onglets :<br>
 Extraire (téléchargement simple, annulation, lecture directe et accès au répertoire),<br>
 Extraction multiple (file d'attente et téléchargement par lot Audio ou Vidéo)<br>
 Recherche YouTube (recherche intégrée avec miniatures, pagination dynamique, cache mémoire et case à
